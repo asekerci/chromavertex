@@ -46,6 +46,8 @@ current thinking on its major components.
 
 #### Software
 - We keep the main firmware on this repository.
+- See [experiments](./experiments/README.md) for how to get started.
+
 
 #### Hardware 
 - VertexBot circuit designs (main board, camera
