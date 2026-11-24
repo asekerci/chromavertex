@@ -169,7 +169,7 @@ void app_main(void)
     uint8_t mac[6];
     esp_efuse_mac_get_default(mac);
 
-    if (pdPASS != xTaskCreate(&task_record_time, "task_record_time", 4096, NULL, 5, NULL)) {
+    if (pdPASS != xTaskCreate(&task_record_time, "record_time", 4096, NULL, 5, NULL)) {
         ESP_LOGE(TAG, "Failed to create record_time task");
     }
 
