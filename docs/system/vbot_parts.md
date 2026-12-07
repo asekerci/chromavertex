@@ -30,7 +30,7 @@ Source: `docs/system/vbot_parts.xls`
 		<tr><td>Yes</td><td>Small disk magnets</td><td>16</td><td></td><td>1</td><td><a href="https://www.aliexpress.com/item/1005009835278747.html">AliExpress</a></td><td>For wheel rotation counters, 3x2 mm</td></tr>
 		<tr><td>Yes</td><td>3M screws and nuts</td><td></td><td></td><td>1</td><td></td><td></td></tr>
 		<tr><td>Yes</td><td>2M screws and nuts</td><td></td><td></td><td>1</td><td></td><td></td></tr>
-		<tr><td>Yes</td><td>3D-printed chassis</td><td></td><td></td><td>0</td><td></td><td>We will use Makerspace printers</td></tr>
+		<tr><td>Yes</td><td>3D-printed body</td><td></td><td></td><td>0</td><td></td><td>Mick's design is in progress, we will use Makerspace printers</td></tr>
 		<tr><td>Yes</td><td>Identification light pillar</td><td></td><td>???</td><td>5</td><td></td><td>Mick's design is in progress</td></tr>
 		<tr><td><strong>Total Must Have</strong></td><td></td><td></td><td></td><td><strong>113.00</strong></td><td></td><td></td></tr>
 </tbody>
