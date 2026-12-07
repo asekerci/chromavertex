@@ -20,7 +20,7 @@ Source: `docs/system/vbot_parts.xls`
 		<tr><td>Yes</td><td>ESP32-S3 N16R8 CAM and OV5640 sensor</td><td>2</td><td>13</td><td>26</td><td><a href="https://www.aliexpress.com/item/1005009210809394.html">AliExpress</a></td><td></td></tr>
 		<tr><td>Yes</td><td>Ball castor wheel</td><td>2</td><td>2</td><td>4</td><td><a href="https://www.aliexpress.com/item/1005007015885174.html">AliExpress</a></td><td></td></tr>
 		<tr><td>Yes</td><td>Motor</td><td>2</td><td>2.5</td><td>5</td><td><a href="https://core-electronics.com.au/tt-motor-l-type-50-rpm.html">Core Electronics</a></td><td></td></tr>
-		<tr><td>Yes</td><td>Wheel</td><td>2</td><td>1.6</td><td>3.2</td><td><a href="https://core-electronics.com.au/wheel-for-tt-motor-60mm-encoder.html">Core Electronics</a></td><td></td></tr>
+		<tr><td>Yes</td><td>Wheel</td><td>2</td><td>1.6</td><td>3.2</td><td><a href="https://core-electronics.com.au/wheel-for-tt-motor-60mm-encoder.html">Core Electronics</a></td><td>It seems that we can 3D print the wheels as well</td></tr>
 		<tr><td>Yes</td><td>0.96 inch OLED display</td><td>1</td><td>3.72</td><td>3.72</td><td><a href="https://www.aliexpress.com/item/1005012369371560.html">AliExpress</a></td><td>TENSTAR 0.96 Inch I2C OLED display module, driver chip SSD1315</td></tr>
 		<tr><td>Yes</td><td>Circle PCB board</td><td>1</td><td>???</td><td>20</td><td></td><td>Patrick's design is in-progress</td></tr>
 		<tr><td>Yes</td><td>Back board</td><td>2</td><td>???</td><td>5</td><td></td><td>Patrick's design is in-progress</td></tr>
