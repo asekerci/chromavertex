@@ -50,7 +50,7 @@ A and B boards, and the secondary board):
 - PS arm: [https://github.com/mhavill/Chromavertex-PS_Arm](https://github.com/mhavill/Chromavertex-PS_Arm)
 - Fuseboard: https://github.com/mhavill/ChromaVertex-Fuseboard
 - Tower connector: https://github.com/mhavill/Chromavertex-TowerConnector
-- Body: [https://github.com/mhavill/ChromaVertex_3D_Prints](https://github.com/mhavill/ChromaVertex_3D_Prints) (for 3D prints)
+- Body: [https://github.com/mhavill/ChromaVertex_3D_Prints](https://github.com/mhavill/ChromaVertex_3D_Prints) 
 
 ### Arena Beacons
 - Firmware for the arena beacons: [https://github.com/mhavill/beacon1-v4](https://github.com/mhavill/beacon1-v4)
