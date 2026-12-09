@@ -47,10 +47,13 @@ current thinking on its major components.
 - VertexBot circuit designs (main board, camera
 A and B boards, and the secondary board):
 [https://github.com/patrickdiligent/VertexBot](https://github.com/patrickdiligent/VertexBot)
-- PS_arm:
+- PS arm: [https://github.com/mhavill/Chromavertex-PS_Arm](https://github.com/mhavill/Chromavertex-PS_Arm)
 - Fuseboard: https://github.com/mhavill/ChromaVertex-Fuseboard
 - Tower connector: https://github.com/mhavill/Chromavertex-TowerConnector
 - Body: [https://github.com/mhavill/ChromaVertex_3D_Prints](https://github.com/mhavill/ChromaVertex_3D_Prints) (for 3D prints)
 
 ### Arena Beacons
 - Firmware for the arena beacons: [https://github.com/mhavill/beacon1-v4](https://github.com/mhavill/beacon1-v4)
+
+### Experiments
+- ChromaVertex light pole detection: [https://github.com/uozuAho/chroma_pole_detect](https://github.com/uozuAho/chroma_pole_detect)
