@@ -3,7 +3,7 @@
 # ChromaVertex Swarm: Experiments in Robot Cooperation
 
 <p align="center">
-  <img src="./docs/images/diagrams/chromavertex_collage.webp" alt="The ChromaVertex swarm idea" width="70%">
+  <img src="./docs/images/diagrams/chromavertex_collage.webp" alt="The ChromaVertex swarm idea" width="85%">
 </p>
 
 ChromaVertex is a community hobby project focused on cooperative robot networks. 
