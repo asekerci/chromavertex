@@ -35,15 +35,19 @@ to create coordinated group motion patterns.
 ## Repositories and Hardware List
 
 We use [KiCad](https://www.kicad.org/) for the circuit
-designs. Since we
-selected ESP32s3-CAMs as the "eyes" of VertexBots, the main software
+designs. Since we selected ESP32s3-CAMs as the "eyes" of VertexBots, the main software
 development is ESP-IDF toolchain.
 
 ### VertexBots
 
+#### Major Components
 - The [VertexBot parts table](docs/system/vbot_parts.md) summarizes our 
 current thinking on its major components.
+
+#### Software
 - We keep the main firmware on this repository.
+
+#### Hardware 
 - VertexBot circuit designs (main board, camera
 A and B boards, and the secondary board):
 [https://github.com/patrickdiligent/VertexBot](https://github.com/patrickdiligent/VertexBot)
