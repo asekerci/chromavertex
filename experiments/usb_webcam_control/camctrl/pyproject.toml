@@ -1,0 +1,12 @@
+[project]
+name = "camctrl"
+version = "0.1.0"
+description = "Host-side control for the usb_webcam_control experiment"
+requires-python = ">=3.14"
+dependencies = [
+    "pyserial",
+    "textual>=8.2.8",
+]
+
+[tool.uv]
+package = false

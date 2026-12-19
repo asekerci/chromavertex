@@ -1,0 +1,3 @@
+# un-ignore locked dependencies. Especially important for USB UVC
+# since idf_component.yml allows any version
+!dependencies.lock
