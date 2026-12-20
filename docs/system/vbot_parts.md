@@ -1,7 +1,5 @@
 # VertexBot Parts List (Markdown)
 
-Source: `docs/system/vbot_parts.xls`
-
 ## Must Have Items
 
 <table border="1" cellspacing="0" cellpadding="6">
