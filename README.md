@@ -31,6 +31,7 @@ and/or triangulation methods to estimate their own positions.
 On top of localization, the robots can run formation-control behaviors
 to create coordinated group motion patterns.
 
+For the project's background, inspirations and roadmap, see the [Deep Dive project page](https://sekerci.info/~ahmet/networked_robotics/deep_dive.html).
 
 ## Repositories and Hardware List
 
