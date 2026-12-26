@@ -51,8 +51,10 @@ current thinking on its major components.
 
 #### Hardware 
 - VertexBot circuit designs (main board, camera
-A and B boards, and the secondary board):
-[https://github.com/patrickdiligent/VertexBot](https://github.com/patrickdiligent/VertexBot)
+A and B boards, and the secondary board): [https://github.com/patrickdiligent/VertexBot](https://github.com/patrickdiligent/VertexBot)
+
+#### Mechanical designs
+A copy of the original TinkerCAD design can be accessed [here](https://www.tinkercad.com/things/cBpLkmOKBvk-collaborative-vertexbot?sharecode=FqrdYfkQOXZAbtHebHe8xVfQGdgGjd8ijDDE0WWGgSE). TinkerCAD exported .stl files are stored in the following repositories:
 - PS arm: [https://github.com/mhavill/Chromavertex-PS_Arm](https://github.com/mhavill/Chromavertex-PS_Arm)
 - Fuseboard: https://github.com/mhavill/ChromaVertex-Fuseboard
 - Tower connector: https://github.com/mhavill/Chromavertex-TowerConnector
