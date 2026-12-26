@@ -22,9 +22,9 @@ version)
 
 ## Testing an ESP32-S3-CAM Board
 
-We use ESP32-S3-CAM boards for our VertexBot designs. See the [ChromaVertex
-Project](https://sekerci.info/~ahmet/networked_robotics/deep_dive.html)
-for more information.
+We use ESP32-S3-CAM boards for our VertexBot designs. For more information, see:
+- [parts list](../../docs/system/vbot_parts.md)
+- [ChromaVertex Project](https://sekerci.info/~ahmet/networked_robotics/deep_dive.html)
 
 Open a terminal window, run the alias you have just defined `init_idf`,
 `cd` to the top-level project directory, that is, the directory containing
@@ -59,3 +59,5 @@ via a USB cable:
 ```bash
 idf.py flash monitor
 ```
+
+Press ctrl+] to exit the serial monitor.
