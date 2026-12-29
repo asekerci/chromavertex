@@ -53,7 +53,7 @@
 		<tr><td>No</td><td>Audio amplifier IC (I2S)</td><td>1</td><td></td><td>2</td><td><a href="https://www.aliexpress.com/item/1005008660121858.html">AliExpress</a></td><td></td></tr>
 		<tr><td>No</td><td>Mini speaker</td><td>1</td><td></td><td>2</td><td><a href="https://www.aliexpress.com/item/1005006651031920.html">AliExpress</a></td><td>Small cavity speaker</td></tr>
 		<tr><td>No</td><td>Microphone (I2S)</td><td>1</td><td></td><td>2</td><td><a href="https://www.aliexpress.com/item/1005010798450348.html">AliExpress</a></td><td></td></tr>
-		<tr><td>No</td><td>Analog microphone</td><td>2</td><td>3</td><td>6</td><td><a href="https://www.aliexpress.com/item/1005006779179992.html">AliExpress</a></td><td></td></tr>
-		<tr><td>No</td><td>IMU</td><td>1</td><td>14.50</td><td>14.50</td><a href="https://www.aliexpress.com/item/1005013215023469.html">AliExpress</a><td></td><td>ICM20948 9-axis accelerometer</td></tr>
+		<tr><td>No</td><td>Analog microphone</td><td>2</td><td> 3.00</td><td> 6.00</td><td><a href="https://www.aliexpress.com/item/1005006779179992.html">AliExpress</a></td><td></td></tr>
+		<tr><td>No</td><td>IMU              </td><td>1</td><td>14.50</td><td>14.50</td><td><a href="https://www.aliexpress.com/item/1005013215023469.html">AliExpress</a></td><td>ICM20948 9-axis accelerometer</td></tr>
 	</tbody>
 </table>
