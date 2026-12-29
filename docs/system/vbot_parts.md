@@ -30,7 +30,7 @@
 		<tr><td>Yes</td><td>2M screws and nuts</td><td></td><td></td><td>1.00</td><td></td><td></td></tr>
 		<tr><td>Yes</td><td>3D-printed body</td><td></td><td></td><td>0.00</td><td></td><td>Mick's design is in-progress, we will use Makerspace printers</td></tr>
 		<tr><td>Yes</td><td>Identification light tower</td><td></td><td>???</td><td>5.00</td><td></td><td>Mick's design is in-progress</td></tr>
-		<tr><td><strong>Total Must Have</strong></td><td></td><td></td><td></td><td><strong>113.00</strong></td><td></td><td></td></tr>
+		<tr><td><strong>Total Must Have</strong></td><td></td><td></td><td></td><td><strong>103.62</strong></td><td></td><td></td></tr>
 </tbody>
 </table>
 	
